@@ -51,7 +51,7 @@ export default function TransactionsPage() {
 
       {loading ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-slate-500">
-          Memuat data...
+          Loading the data...
         </div>
       ) : null}
 
